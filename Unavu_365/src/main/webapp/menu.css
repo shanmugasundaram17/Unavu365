@@ -1,0 +1,128 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+    padding: 20px;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* MENU CONTAINER */
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* MENU CARD */
+.menu-card {
+    display: flex;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.menu-card:hover {
+    transform: scale(1.01);
+}
+
+/* IMAGE */
+.menu-card img {
+    width: 180px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* DETAILS */
+.menu-details {
+    padding: 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-header h3 {
+    color: #222;
+}
+
+.rating {
+    background: #48c479;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* DESCRIPTION */
+.description {
+    margin: 10px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+/* FOOTER */
+.menu-footer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* AVAILABILITY */
+.available {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.available.yes {
+    color: green;
+}
+
+.available.no {
+    color: red;
+}
+
+/* BUTTON */
+.menu-footer button {
+    margin-left: auto;
+    padding: 8px 16px;
+    border: none;
+    background-color: #fc8019;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.menu-footer button:hover {
+    background-color: #e86c00;
+}
+
+.menu-footer button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
